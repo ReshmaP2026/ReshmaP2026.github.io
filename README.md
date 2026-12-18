@@ -17,3 +17,6 @@ I deployed the website using GitHub Pages.
 ## Live Website
 https://reshmap2026.github.io/
 
+## Develpoed By
+Reshma P
+
